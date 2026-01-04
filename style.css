@@ -1,0 +1,33 @@
+body {
+    background-color: #F6F0D7;
+    font-family: serif;
+    color: #452829;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.main {
+    margin: 20px 100px;
+    padding-bottom: 10px;
+}
+nav {
+    background-color: #89986D;
+    padding: 15px;
+}
+nav a {
+    color: #452829;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.para {
+    line-height: 1.6;
+    text-align: justify;
+}
+ul {
+    text-align: left;
+}
+footer {
+    background-color: #C5D89D;
+    padding: 20px;
+}
